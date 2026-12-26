@@ -202,6 +202,25 @@ function searchJobs(){
  }
  // Supabase থেকে চাকরির তথ্য যুক্ত হলে এখানে Search ও Filter কাজ করবে।
 }
+// SUPABASE CONNECTION TEST
+const SUPABASE_URL = "https://oxtdqggcfwitjuitwlda.supabase.co";
+const SUPABASE_KEY = sb_publishable_oUJG7a0cs6iwf-XfONlEWA_TNAGW2V9;
+fetch(SUPABASE_URL + "/rest/v1/", {
+  method: "GET",
+  headers: {
+    "apikey": SUPABASE_KEY
+  }
+})
+.then(response => {
+  if (response.ok) {
+    alert("JOB SANDHAN: Supabase Connected Successfully!");
+  } else {
+    alert("Connection Error: " + response.status);
+  }
+})
+.catch(error => {
+  alert("Connection Failed: " + error.message);
+});
 </script>
 </body>
 </html>
