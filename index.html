@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b72">
+<title>JOB SANDHAN | Government Job Portal</title>
+<meta name="description" content="Find the latest verified Government Job Notifications in India and West Bengal.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,'Noto Sans Bengali',sans-serif;background:#f4f7fc;color:#1e293b;line-height:1.6}
+header{background:#123b72;color:white;padding:15px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-size:26px;font-weight:800;letter-spacing:1px}
+.logo span{color:#fbbf24}
+nav{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+nav a:hover{color:#fbbf24}
+select,button,input{font:inherit}
+.lang{padding:8px;border-radius:6px;border:0}
+.hero{background:linear-gradient(120deg,#123b72,#1765aa);color:white;text-align:center;padding:65px 20px}
+.hero h1{font-size:38px;margin-bottom:12px}
+.hero p{font-size:17px;margin-bottom:25px}
+.search{max-width:650px;margin:auto;display:flex;background:white;padding:6px;border-radius:9px;gap:5px}
+.search input{flex:1;min-width:0;border:0;padding:13px;outline:none}
+.search button{background:#f59e0b;color:#172554;border:0;padding:12px 22px;border-radius:6px;font-weight:bold;cursor:pointer}
+.container{max-width:1150px;margin:35px auto;padding:0 18px}
+.section-title{text-align:center;font-size:27px;margin-bottom:25px;color:#123b72}
+.categories{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}
+.category{background:white;padding:23px 12px;text-align:center;border-radius:12px;box-shadow:0 3px 14px #0000000d;text-decoration:none;color:#123b72;border:1px solid #e5eaf2;transition:.2s}
+.category:hover{transform:translateY(-4px);box-shadow:0 7px 18px #00000015}
+.category .emoji{font-size:30px;display:block;margin-bottom:8px}
+.category h3{font-size:16px}
+.category p{font-size:12px;color:#64748b;margin-top:5px}
+.notice{background:#fff7df;border-left:4px solid #e9a000;padding:15px;margin:25px 0;border-radius:5px;color:#664b0b}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:20px}
+.filter{padding:9px 18px;border:1px solid #cbd5e1;background:white;border-radius:25px;cursor:pointer}
+.filter.active{background:#123b72;color:white;border-color:#123b72}
+.job-list{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.job-card{background:white;border:1px solid #e2e8f0;border-radius:10px;padding:20px}
+.job-card h3{color:#123b72;margin-bottom:7px}
+.job-card p{font-size:14px;color:#64748b}
+.job-card a{display:inline-block;margin-top:12px;color:#1765aa;font-weight:bold;text-decoration:none}
+.empty{text-align:center;background:white;padding:35px 15px;border-radius:10px;color:#64748b;grid-column:1/-1}
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:35px 0}
+.info div{background:white;padding:20px;border-radius:10px;text-align:center}
+.info h3{color:#123b72;margin-bottom:5px}
+footer{background:#102c50;color:white;text-align:center;padding:28px 15px;margin-top:45px}
+footer p{font-size:13px;color:#d4deeb;margin:5px}
+footer a{color:#fbbf24;text-decoration:none}
+@media(max-width:700px){
+ header{justify-content:center;text-align:center}
+ nav{justify-content:center}
+ .hero h1{font-size:29px}
+ .categories{grid-template-columns:repeat(2,1fr)}
+ .job-list{grid-template-columns:1fr}
+ .info{grid-template-columns:1fr}
+ .search button{padding:10px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">JOB <span>SANDHAN</span></div>
+ <nav>
+  <a href="#home" data-en="Home" data-bn="হোম" data-hi="होम">হোম</a>
+  <a href="#categories" data-en="Categories" data-bn="বিভাগ" data-hi="श्रेणियाँ">বিভাগ</a>
+  <a href="#jobs" data-en="Latest Jobs" data-bn="নতুন চাকরি" data-hi="नई नौकरियां">নতুন চাকরি</a>
+  <a href="#about" data-en="About" data-bn="আমাদের সম্পর্কে" data-hi="हमारे बारे में">আমাদের সম্পর্কে</a>
+  <select class="lang" id="language" aria-label="Select language">
+   <option value="bn">বাংলা</option>
+   <option value="en">English</option>
+   <option value="hi">हिन्दी</option>
+  </select>
+ </nav>
+</header>
+
+<section class="hero" id="home">
+ <h1 data-en="Find Your Government Job" data-bn="আপনার পছন্দের সরকারি চাকরি খুঁজুন" data-hi="अपनी सरकारी नौकरी खोजें">আপনার পছন্দের সরকারি চাকরি খুঁজুন</h1>
+ <p data-en="Latest Government Job Notifications – India & West Bengal"
+ data-bn="ভারতবর্ষ ও পশ্চিমবঙ্গের সর্বশেষ সরকারি চাকরির বিজ্ঞপ্তি"
+ data-hi="भारत और पश्चिम बंगाल की नवीनतम सरकारी नौकरी सूचनाएं">
+ ভারতবর্ষ ও পশ্চিমবঙ্গের সর্বশেষ সরকারি চাকরির বিজ্ঞপ্তি
+ </p>
+ <div class="search">
+  <input id="searchInput" type="search" placeholder="চাকরি খুঁজুন..." data-placeholder-en="Search jobs..." data-placeholder-bn="চাকরি খুঁজুন..." data-placeholder-hi="नौकरी खोजें...">
+  <button onclick="searchJobs()" data-en="Search" data-bn="খুঁজুন" data-hi="खोजें">খুঁজুন</button>
+ </div>
+</section>
+
+<main class="container">
+ <section id="categories">
+  <h2 class="section-title" data-en="Find Jobs By Category" data-bn="বিভাগ অনুযায়ী চাকরি খুঁজুন" data-hi="श्रेणी के अनुसार नौकरी खोजें">বিভাগ অনুযায়ী চাকরি খুঁজুন</h2>
+  <div class="categories">
+   <a class="category" href="#jobs" onclick="selectCategory('india')">
+    <span class="emoji">🇮🇳</span>
+    <h3 data-en="Central Government" data-bn="কেন্দ্রীয় সরকারি চাকরি" data-hi="केंद्र सरकार की नौकरियां">কেন্দ্রীয় সরকারি চাকরি</h3>
+    <p>All India</p>
+   </a>
+   <a class="category" href="#jobs" onclick="selectCategory('westbengal')">
+    <span class="emoji">🏛️</span>
+    <h3 data-en="West Bengal Jobs" data-bn="পশ্চিমবঙ্গ সরকারি চাকরি" data-hi="पश्चिम बंगाल की नौकरियां">পশ্চিমবঙ্গ সরকারি চাকরি</h3>
+    <p>West Bengal</p>
+   </a>
+   <a class="category" href="#jobs" onclick="selectCategory('railway')">
+    <span class="emoji">🚆</span>
+    <h3 data-en="Railway Jobs" data-bn="রেলওয়ে চাকরি" data-hi="रेलवे नौकरियां">রেলওয়ে চাকরি</h3>
+    <p>Indian Railways</p>
+   </a>
+   <a class="category" href="#jobs" onclick="selectCategory('defence')">
+    <span class="emoji">🛡️</span>
+    <h3 data-en="Defence Jobs" data-bn="প্রতিরক্ষা বিভাগ" data-hi="रक्षा नौकरियां">প্রতিরক্ষা বিভাগ</h3>
+    <p>Defence</p>
+   </a>
+  </div>
+ </section>
+
+ <div class="notice" data-en="Important: Always verify recruitment details through the official government notification before applying."
+ data-bn="বিশেষ সতর্কতা: আবেদন করার আগে অবশ্যই সরকারি ওয়েবসাইটের মূল বিজ্ঞপ্তি যাচাই করুন।"
+ data-hi="महत्वपूर्ण: आवेदन करने से पहले आधिकारिक सरकारी अधिसूचना अवश्य जांचें।">
+ বিশেষ সতর্কতা: আবেদন করার আগে অবশ্যই সরকারি ওয়েবসাইটের মূল বিজ্ঞপ্তি যাচাই করুন।
+ </div>
+
+ <section id="jobs">
+  <h2 class="section-title" data-en="Latest Job Notifications" data-bn="সর্বশেষ চাকরির বিজ্ঞপ্তি" data-hi="नवीनतम नौकरी अधिसूचनाएं">সর্বশেষ চাকরির বিজ্ঞপ্তি</h2>
+  <div class="filters">
+   <button class="filter active" onclick="selectCategory('all',this)" data-en="All Jobs" data-bn="সব চাকরি" data-hi="सभी नौकरियां">সব চাকরি</button>
+   <button class="filter" onclick="selectCategory('india',this)" data-en="India" data-bn="ভারত" data-hi="भारत">ভারত</button>
+   <button class="filter" onclick="selectCategory('westbengal',this)" data-en="West Bengal" data-bn="পশ্চিমবঙ্গ" data-hi="पश्चिम बंगाल">পশ্চিমবঙ্গ</button>
+   <button class="filter" onclick="selectCategory('railway',this)" data-en="Railway" data-bn="রেলওয়ে" data-hi="रेलवे">রেলওয়ে</button>
+  </div>
+  <div class="job-list" id="jobList">
+   <div class="empty" data-en="Job notifications will appear here after official verification and publication."
+   data-bn="সরকারি বিজ্ঞপ্তি যাচাই ও প্রকাশ করার পর এখানে চাকরির তথ্য দেখা যাবে।"
+   data-hi="आधिकारिक सत्यापन और प्रकाशन के बाद यहां नौकरी की जानकारी दिखाई देगी।">
+   সরকারি বিজ্ঞপ্তি যাচাই ও প্রকাশ করার পর এখানে চাকরির তথ্য দেখা যাবে।
+   </div>
+  </div>
+ </section>
+
+ <section class="info" id="about">
+  <div>
+   <h3 data-en="Verified Information" data-bn="যাচাইকৃত তথ্য" data-hi="सत्यापित जानकारी">যাচাইকৃত তথ্য</h3>
+   <p data-en="Official recruitment sources" data-bn="সরকারি নিয়োগের মূল সূত্র" data-hi="आधिकारिक भर्ती स्रोत">সরকারি নিয়োগের মূল সূত্র</p>
+  </div>
+  <div>
+   <h3 data-en="Direct Apply Links" data-bn="সরাসরি আবেদন লিংক" data-hi="सीधे आवेदन लिंक">সরাসরি আবেদন লিংক</h3>
+   <p data-en="Apply through official websites" data-bn="সরকারি ওয়েবসাইটে আবেদন" data-hi="आधिकारिक वेबसाइट से आवेदन">সরকারি ওয়েবসাইটে আবেদন</p>
+  </div>
+  <div>
+   <h3 data-en="Free Job Updates" data-bn="বিনামূল্যে চাকরির খবর" data-hi="निःशुल्क नौकरी अपडेट">বিনামূল্যে চাকরির খবর</h3>
+   <p data-en="Easy access to job information" data-bn="সহজে চাকরির তথ্য পান" data-hi="नौकरी की जानकारी आसानी से पाएं">সহজে চাকরির তথ্য পান</p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ <div class="logo">JOB <span>SANDHAN</span></div>
+ <p data-en="Your Government Job Search Partner"
+ data-bn="সরকারি চাকরি খোঁজার বিশ্বস্ত সঙ্গী"
+ data-hi="सरकारी नौकरी खोजने में आपका साथी">সরকারি চাকরি খোঁজার বিশ্বস্ত সঙ্গী</p>
+ <p>India | West Bengal</p>
+ <p>© 2026 JOB SANDHAN. All Rights Reserved.</p>
+ <p data-en="Independent job information platform. Not a government website."
+ data-bn="স্বাধীন চাকরির তথ্য পরিষেবা। এটি কোনও সরকারি ওয়েবসাইট নয়।"
+ data-hi="स्वतंत्र नौकरी सूचना मंच। यह सरकारी वेबसाइट नहीं है।">
+ স্বাধীন চাকরির তথ্য পরিষেবা। এটি কোনও সরকারি ওয়েবসাইট নয়।
+ </p>
+</footer>
+
+<script>
+const languageSelect=document.getElementById('language');
+
+languageSelect.addEventListener('change',function(){
+ const lang=this.value;
+ document.documentElement.lang=lang;
+ document.querySelectorAll('[data-'+lang+']').forEach(el=>{
+  el.textContent=el.getAttribute('data-'+lang);
+ });
+ const search=document.getElementById('searchInput');
+ search.placeholder=search.getAttribute('data-placeholder-'+lang);
+});
+
+function selectCategory(category,button){
+ document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));
+ if(button) button.classList.add('active');
+ window.selectedJobCategory=category;
+ searchJobs();
+}
+
+function searchJobs(){
+ const input=document.getElementById('searchInput').value.trim();
+ const lang=languageSelect.value;
+ const empty=document.querySelector('.empty');
+ if(empty){
+  const messages={
+   bn:'এখনও কোনও প্রকাশিত চাকরির বিজ্ঞপ্তি নেই। পরে আবার দেখুন।',
+   en:'No published job notifications are available yet. Please check again later.',
+   hi:'अभी कोई प्रकाशित नौकरी अधिसूचना उपलब्ध नहीं है। बाद में फिर देखें।'
+  };
+  empty.textContent=messages[lang];
+ }
+ // Supabase থেকে চাকরির তথ্য যুক্ত হলে এখানে Search ও Filter কাজ করবে।
+}
+</script>
+</body>
+</html>
